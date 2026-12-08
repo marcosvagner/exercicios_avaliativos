@@ -1,0 +1,5 @@
+int(input("Digite um número"))
+float(input("Digite um número"))
+str(input("Digite um texto"))
+bool(input("Digite um valor lógico"))
+print(int,float,str,bool)
